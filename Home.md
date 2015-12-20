@@ -1,5 +1,5 @@
 Welcome to the ISBHU wiki!
-
+![The Banaras Hindu University, Varanasi - The Capital of Knowledge](https://github.com/BanarasHinduUniversity/ISBHU/blob/master/Logo/BHU_Banner.jpg)
 # IS-BHU
 The Institute of Science - Banaras Hindu University, Varanasi unofficial power point presentation template for internal and external, students, faculties or for conferences.
 
